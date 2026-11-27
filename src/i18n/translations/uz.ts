@@ -12,7 +12,7 @@ export const uz: SiteCopy = {
     },
     services: {
       title: 'Xizmatlar va ish namunalari — Temrjan Khasenov',
-      description: 'API, Telegram mahsulotlari, bilimlar bo‘yicha qidiruv, avtomatlashtirish va huquqlari cheklangan AI agentlari. Biotact, Rustok va OltinPay namunalari.',
+      description: 'API, Telegram mahsulotlari, bilimlar bo‘yicha qidiruv, avtomatlashtirish va huquqlari cheklangan AI agentlari. Workloom, Rustok va OltinPay namunalari.',
     },
   },
   nav: { home: 'Bosh sahifa', resume: 'Rezyume', services: 'Xizmatlar', menu: 'Menyu', language: 'Til' },
@@ -100,10 +100,10 @@ export const uz: SiteCopy = {
     caseStatus: 'Holat',
     cases: [
       {
-        title: 'Biotact',
-        challenge: 'Mahsulot bilimlari va kelayotgan so‘rovlardan turli kanallarda foydalanish.',
-        contribution: 'Bilimlar qidiruvi, AI maslahatchisi va Telegram hamda bog‘liq interfeyslar uchun so‘rovlarni tartibli qayta ishlashni yaratdim.',
-        status: 'Ishlayotgan mahsulot',
+        title: 'Workloom',
+        challenge: 'Turli bo‘limlar hujjatlari va audio yozuvlari bo‘yicha qidiruvni, muloqotdan buyurtma qabul qilishni hamda kadrlar hujjatlarini bitta platformada birlashtirish.',
+        contribution: 'Bo‘limlar bo‘yicha huquqlar ajratilgan FastAPI, Qdrant va React asosidagi modulli platforma, buyurtmalarni ajratib olish va DOCX yaratish tizimini ishlab chiqdim.',
+        status: 'Ochiq kodli namunaviy platforma (MIT)',
       },
       {
         title: 'Rustok',

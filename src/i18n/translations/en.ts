@@ -107,7 +107,7 @@ export const en: SiteCopy = {
     },
     services: {
       title: 'Services and selected work — Temrjan Khasenov',
-      description: 'APIs, Telegram products, knowledge search, operations automation and bounded AI agents. Selected work: Biotact, Rustok and OltinPay.',
+      description: 'APIs, Telegram products, knowledge search, operations automation and bounded AI agents. Selected work: Workloom, Rustok and OltinPay.',
     },
   },
   nav: { home: 'Home', resume: 'Résumé', services: 'Services', menu: 'Menu', language: 'Language' },
@@ -195,10 +195,10 @@ export const en: SiteCopy = {
     caseStatus: 'Status',
     cases: [
       {
-        title: 'Biotact',
-        challenge: 'Make product knowledge and incoming requests usable across several customer channels.',
-        contribution: 'Built knowledge search, an AI consultant and structured request handling for Telegram and related interfaces.',
-        status: 'Operating product',
+        title: 'Workloom',
+        challenge: 'Unify multi-department document and audio knowledge search, structured request intake and HR document workflows in one platform.',
+        contribution: 'Built a modular FastAPI, Qdrant and React platform with department-scoped RAG, conversational order extraction and DOCX automation.',
+        status: 'Open-source reference platform (MIT)',
       },
       {
         title: 'Rustok',

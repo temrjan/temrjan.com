@@ -1,8 +1,8 @@
 export const CAPABILITIES_URL = 'https://github.com/temrjan/capabilities#readme';
 
 export const CASE_SOURCES = [
-  { name: 'Biotact', href: 'https://github.com/temrjan/biotact-core-v2' },
-  { name: 'Rustok', href: 'https://github.com/temrjan/rustok' },
+  { name: 'Workloom', href: 'https://github.com/temrjan/workloom' },
+  { name: 'rustok-org', href: 'https://github.com/rustok-org' },
   { name: 'OltinPay', href: 'https://github.com/temrjan/OltinPay' },
 ] as const;
 
